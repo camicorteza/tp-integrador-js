@@ -16,7 +16,7 @@ app.use(logger);
 // Middleware 
 app.use(express.static(path.join(__dirname, "public")));
 
-// Middlewares 
+// Middlewares de parseo: permiten leer JSON y datos de formularios en el body de las peticiones
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
