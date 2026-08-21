@@ -88,3 +88,6 @@ Esta primera etapa buscó dejar una base sólida y modular que sea fácil de ext
 ## Autora
 
 Camila Corteza — [LinkedIn](https://linkedin.com/in/camicorteza) · [GitHub](https://github.com/camicorteza)
+
+## Estado del proyecto Parte 1 (Módulo 6)
+ completada y subida a GitHub. Guarda el archivo.
