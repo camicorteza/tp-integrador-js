@@ -1,0 +1,9 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno reales (no subir credenciales)
+.env
+
+# Sistema operativo / editor
+.DS_Store
+.vscode/

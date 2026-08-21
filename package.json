@@ -1,0 +1,20 @@
+{
+  "name": "tp-integrador-js",
+  "version": "1.0.0",
+  "description": "Aplicación web con Node.js y Express - TP Integrador Full Stack JavaScript (Parte 1, Módulo 6)",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Camila Corteza",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
